@@ -1,0 +1,20 @@
+-- database: ./todo.db
+
+-- Чтобы выполнить весь файл, нажмите кнопку ▷ в правом верхнем углу окна.
+
+SELECT * FROM tasks;
+
+
+INSERT INTO tasks (task) VALUES ("Убраться");
+
+INSERT INTO tasks (task) VALUES ("Сходить в магазин");
+
+INSERT INTO tasks (task) VALUES ("Купить машину");
+
+DELETE FROM tasks;
+
+DELETE FROM sqlite_sequence;
+
+SELECT * FROM sqlite_sequence;
+
+UPDATE sqlite_sequence SET seq = 1 WHERE name = 'tasks';
